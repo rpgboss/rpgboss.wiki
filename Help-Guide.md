@@ -15,6 +15,11 @@
 ## Interface
 
 1.  Project
- - New Project - Create a new project
-  - Option to select the location where the project will be created.
-  - Project shortname : will be found when loading a project
+
+-- New Project - Create a new project
+  * - Option to select the location where the project will be created.
+  * - Project shortname : will be found when loading a project
+
+-- Load Project - Load your projects
+  * - Option to select the location where projects are created.
+  * - Project shortname show a list of shortname of project created.
