@@ -11,3 +11,10 @@
 
 ### Source Code
 - Download the rpgboss latest source code [Releases](https://github.com/tommycli/rpgboss/releases)
+
+## Interface
+
+1.  Project
+* New Project - Create a new project
+  - Option to select the location where the project will be created.
+  - Project shortname : will be found when loading a project
