@@ -16,7 +16,7 @@
 
 ![intereface](https://lh5.googleusercontent.com/-m65HLEfo91Y/U_4c5yKZ-5I/AAAAAAAAANE/drXw0oqFSyY/w850-h459-no/Interface.jpg)
 
-1. Project
+1. [Project](https://github.com/rpgboss/rpgboss/wiki/Help-Guide#project)
 2. Database
 3. Resource
 4. Play
