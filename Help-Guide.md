@@ -47,3 +47,8 @@
 
   * - Option to select the location where projects are created.
   * - Project shortname show a list of shortname of project created.
+
+-- Save Project - Saves current loaded project
+
+### Database
+
