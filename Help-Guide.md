@@ -1,3 +1,4 @@
+topx
 ## Installation
 ### Github
 * Installing from github Check [here](https://github.com/tommycli/rpgboss#building)
@@ -17,7 +18,7 @@
 ![intereface](https://lh5.googleusercontent.com/-m65HLEfo91Y/U_4c5yKZ-5I/AAAAAAAAANE/drXw0oqFSyY/w850-h459-no/Interface.jpg)
 
 1. [Project](https://github.com/rpgboss/rpgboss/wiki/Help-Guide#project)
-2. Database
+2. [Database](https://github.com/rpgboss/rpgboss/wiki/Help-Guide#database)
 3. Resource
 4. Play
 5. Zoom
