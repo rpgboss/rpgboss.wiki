@@ -28,23 +28,23 @@
 
 ### Project
 
-![](https://lh3.ggpht.com/w0SFL1TQYPyOhe_O6Yn3FXJXaL80ErPSDMHF1s7ZNkKPMy7-XHbLcKpaVyWIdotQfgEN=s104)
+![](https://lh3.googleusercontent.com/-kDwKePqufhM/U_lJFYlA0CI/AAAAAAAAALk/TFKDBecvzTs/w118-h96-no/Project.jpg)
 
 -- New Project - Create a new project
 
-![](https://lh6.ggpht.com/9cabDYpsTp6YWvlm0S79_vlFy2ylPeaYXz0jepcxjOqwbtQqMeEZuWKg2kfUc6-PHrsQNyI=s109)
+![](https://lh3.googleusercontent.com/-tMU33UduRxk/U_lJFGBtg0I/AAAAAAAAALc/0_pvWnM9FUs/w232-h181-no/New%2BProject.jpg)
 
   * - Option to select the location where the project will be created.
 
-![](https://lh5.ggpht.com/gncIYEdbNvo-s1U_zQPaJME77XxpXwn9xRu0FAGYdfve0SvC0lhJfy2_lxgDKkq5NacvwBo=s170)
+![](https://lh6.googleusercontent.com/-vF4K2LzCgFw/U_lJFfLKk0I/AAAAAAAAALo/3bPYc78F33c/w677-h239-no/New%2BProject%2BChoose%2BDirectory.jpg)
 
   * - Project shortname : will be found when loading a project
 
-![](https://lh5.ggpht.com/9dIZrf-4t8NtIl_nvShEGywU6BZwsx1dbqLaWribCFeugsZt3wpTbvQoaVbxJjd_JCgVMVw=s108)
+![](https://lh4.googleusercontent.com/-kkOAdcZSG58/U_lLafuLWUI/AAAAAAAAAMU/XbsUh_vFGXc/w229-h181-no/New%2BProject%2BShortname.jpg)
 
 -- Load Project - Load your projects
 
-![](https://lh6.ggpht.com/srkmGiwxQieuOuNKvrhyYMNbzL08JZyVaGnxEa-pLfJ_hQF1woyl4Jkx9tI30E6kw1hw=s109)
+![](https://lh3.googleusercontent.com/-6T0B4sYOblo/U_lL7Vz4q7I/AAAAAAAAAMk/SEZH85G1rOI/w386-h299-no/Load%2BProject.jpg)
 
   * - Option to select the location where projects are created.
   * - Project shortname show a list of shortname of project created.
