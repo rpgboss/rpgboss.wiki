@@ -1,19 +1,6 @@
 # Roadmap to V1
 
 ## V 0.6.0
-* Show Picture CMD
-* Move Picture CMD
-* Erase Picture CMD
-* Play Animation CMD
-* Call Menu CMD
-* Loop CMD
-* Keyboard Input CMD
-* Exit Loop CMD
-* Call Save Menu CMD
-* Enable/Disable Menu CMD
-* Set Variable CMD
-* Set Switch CMD
-* Number Input CMD
 * Show Choice CMD
 * Start Countdown CMD
 * If Condition CMD
@@ -29,6 +16,43 @@
 * Change MP CMD
 * Change EXP CMD
 * Full Heal CMD
+
+## V 0.7.0
+* Asset Server API Binding (experimental Testing)
+* Move Event CMD Enhancement = RPG Maker Style (+ fixed 1 number Steps)
+* Show Picture CMD
+* Move Picture CMD
+* Erase Picture CMD
+* Play Animation CMD
+* Call Menu CMD
+* Loop CMD
+* Keyboard Input CMD
+* Exit Loop CMD
+* Call Save Menu CMD
+* Enable/Disable Menu CMD
+* Set Variable CMD
+* Set Switch CMD
+* Number Input CMD
+
+## V 0.8.0
+* Event SearchBox (https://github.com/rpgboss/rpgboss/issues/146)
+* Fade Out BGM CMD
+* Play BGM CMD
+* Play Soundeffect CMD
+* Stop Soundeffect CMD
+* Input Name CMD
+* Exit Game CMD
+* Back to Titelscreen CMD
+* Change Battle BGM CMD
+* Change Battle End BGM CMD
+* On/Off Random Encounter BMG CMD
+* Change MessageBox Color/Style CMD
+* Play Movie CMD
+* Show Mapname CMD
+* Change Tileset CMD
+* Change Battle Background CMD
+
+## V 0.9.0
 * Change Level CMD
 * Change Character Attribute CMD
 * Change Character Skill CMD
@@ -36,14 +60,19 @@
 * Change Name CMD
 * Change Character Class CMD
 * Change Character Description? CMD 
-
-## V 0.7.0
-* Asset Server API Binding (experimental Testing)
-* Move Event CMD Enhancement = RPG Maker Style (+ fixed 1 number Steps)
-
-## V 0.8.0
-* Event SearchBox (https://github.com/rpgboss/rpgboss/issues/146)
-
-## V 0.9.0
+* Teleport Vehicle CMD
+* Scroll Map CMD
+* Enter/Exit Vehicle CMD
+* Hide/Show Event CMD
+* Show Speachbubble CMD
+* Remove Event CMD
+* Fade Out Screen CMD
+* Fade In Screen CMD
+* Tint Screen CMD
+* Blink Screen CMD
+* Shake Screen CMD
+* Wait CMD
+* Activate/Deactive Weathereffects CMD
+* Fade In BGM CMD
 
 ## V 1.0.0
