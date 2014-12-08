@@ -4,6 +4,6 @@
  - [Creating your First Game] (https://github.com/rpgboss/rpgboss/wiki/2.-Creating-a-Basic-Game)
 
 2. [Creating Events] (https://github.com/rpgboss/rpgboss/wiki/3.-Creating-Events)
- - [NPC's]
+ - [NPC's] (https://github.com/rpgboss/rpgboss/wiki/NPC-Events)
  - [Chests]
  - [Custom Event]
