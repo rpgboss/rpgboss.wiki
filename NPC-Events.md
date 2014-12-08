@@ -35,3 +35,6 @@ To create an NPC:
 
 ![](https://lh3.googleusercontent.com/-vdtvug3ba60/VIWvvrMNQeI/AAAAAAAABQo/CYTK4apj4xE/w958-h766-no/NPC6.JPG)
 
+
+
+## [Creating Events - Home] (https://github.com/rpgboss/rpgboss/wiki/3.-Creating-Events)
