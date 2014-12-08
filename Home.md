@@ -5,5 +5,5 @@
 
 2. [Creating Events] (https://github.com/rpgboss/rpgboss/wiki/3.-Creating-Events)
  - [NPC's] (https://github.com/rpgboss/rpgboss/wiki/NPC-Events)
- - [Chests]
+ - [Chests] (https://github.com/rpgboss/rpgboss/wiki/Chest-Events)
  - [Custom Event]
