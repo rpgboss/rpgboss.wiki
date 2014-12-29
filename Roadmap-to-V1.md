@@ -1,7 +1,7 @@
 # Roadmap to V1
 
 ## V 0.6.0
-* Show Choice CMD
+* <s>Show Choice CMD</s>
 * Start Countdown CMD
 * If Condition CMD
 * Exit Event Commands CMD
@@ -20,9 +20,9 @@
 ## V 0.7.0
 * Asset Server API Binding (experimental Testing)
 * Move Event CMD Enhancement = RPG Maker Style (+ fixed 1 number Steps)
-* Show Picture CMD
+* <s>Show Picture CMD</s>
 * Move Picture CMD
-* Erase Picture CMD
+* <s>Erase Picture CMD</s>
 * Play Animation CMD
 * Call Menu CMD
 * Loop CMD
@@ -36,9 +36,9 @@
 
 ## V 0.8.0
 * Event SearchBox (https://github.com/rpgboss/rpgboss/issues/146)
-* Fade Out BGM CMD
-* Play BGM CMD
-* Play Soundeffect CMD
+* <s>Fade Out BGM CMD</s>
+* <s>Play BGM CMD</s>
+* <s>Play Soundeffect CMD</s>
 * Stop Soundeffect CMD
 * Input Name CMD
 * Exit Game CMD
@@ -73,6 +73,6 @@
 * Shake Screen CMD
 * Wait CMD
 * Activate/Deactive Weathereffects CMD
-* Fade In BGM CMD
+* <s>Fade In BGM CMD</s>
 
 ## V 1.0.0
