@@ -8,7 +8,7 @@
 * Add Label CMD
 * Goto Label CMD
 * Comment CMD
-* Change Money CMD
+* <s>Change Money CMD</s>
 * Change Weapon CMD
 * Change Armor CMD
 * Change Party Members CMD
@@ -18,7 +18,7 @@
 * Full Heal CMD
 
 ## V 0.7.0
-* Asset Server API Binding (experimental Testing)
+* <s>Asset Server API Binding (experimental Testing)</s>
 * Move Event CMD Enhancement = RPG Maker Style (+ fixed 1 number Steps)
 * <s>Show Picture CMD</s>
 * Move Picture CMD
