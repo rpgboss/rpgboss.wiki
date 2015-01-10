@@ -1,3 +1,14 @@
+# How to add an EventCmd Quick start
+
+These two commits show an example of how to add an EventCmd. In this case, the If Condition event command. These commits include the Javascript rendering, unit tests, and the editor GUI support:
+
+https://github.com/rpgboss/rpgboss/commit/874e04b7c32ae43b4185457ff6081aed49e0fbb1
+https://github.com/rpgboss/rpgboss/commit/c7a50cd6dcdf560d177f8b4b2935494473e5c924
+
+Read on below for more technical details.
+
+# Intro
+
 All scripts (and Events) run on their own thread. They have access to some of the game variables as defined in:
 
 https://github.com/rpgboss/rpgboss/blob/master/common/src/main/scala/rpgboss/player/ScriptThread.scala
