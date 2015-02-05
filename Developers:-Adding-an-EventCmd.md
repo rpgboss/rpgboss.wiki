@@ -44,8 +44,20 @@ Tips:
       WhileLoopUI)
   ```
 
-5. After your command is successfully added you need to add translationkeys
+#### UI Translation
+
+If you want to add translations for your UI, all you need is replace ```needsTranslation("Set Windowskin")``` to ```getMessage("Set_Windowskin")```.
 
 In ```editor/src/main/resources``` are editorMessages_*.properties files.
 
-Just add everywhere your keys and you are done!
+```
+...
+   Tint_Screen = Tint Screen
+   Color_And_Alpha = Color And Alpha
+   While_Loop = While Loop
+   Conditions = Conditions
+   Sleep = Sleep
+   Set_Windowskin = Set Windowskin
+...
+```
+Just add your key and value you are done!
