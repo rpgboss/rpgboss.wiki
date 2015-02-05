@@ -1,5 +1,15 @@
 This guide is for after you've already defined a new function in ScriptInterface.scala, and you want to add an EventCmd in the editor.
 
+Path to ScriptInterface.scala is ```common/src/main/scala/rpgboss/player```.
+Adding a function is the first step to adding a event cmd to the editor.
+```
+  def setWindowskin(windowskinPath: String) = syncRun {
+    game.setWindowskin(windowskinPath)
+  }
+```
+If you add this function into the ```ScriptInterface``` class it will be available
+in javascript as ```game.setWindowskin(windowskinPath)```.
+
 Follow the example of this commit:
 https://github.com/rpgboss/rpgboss/commit/86d9bc53b2ad83b71d8daf41cf41daf1131692bb
 
