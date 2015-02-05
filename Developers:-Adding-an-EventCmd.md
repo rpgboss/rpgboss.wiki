@@ -22,7 +22,7 @@ Tips:
     classOf[WhileLoop])) + EventRenameHints
   ```
 
-3. In EventCmdUI.scala, you must create an EventCmdUI object.
+3. In EventCmdUI.scala, you must create an EventCmdUI object. The `category` field in the EventCmdUI object defines where in the NewEventCmdDialog the button appears. The NewEventCmdDialog's list of buttons is automatically generated, so defining and listing a new EventCmdUI should be sufficient to add it to the NewEventCmdDialog.
   ```
   object SetWindowskinUI extends EventCmdUI[SetWindowskin] {
     override def category = Windows
