@@ -43,3 +43,9 @@ Tips:
       ...
       WhileLoopUI)
   ```
+
+5. After your command is successfully added you need to add translationkeys
+
+In ```editor/src/main/resources``` are editorMessages_*.properties files.
+
+Just add everywhere your keys and you are done!
