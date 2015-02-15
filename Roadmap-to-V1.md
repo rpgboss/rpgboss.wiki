@@ -2,8 +2,8 @@
 
 ## V 0.6.0
 * <s>Show Choice CMD</s>
-* Start Countdown CMD
-* If Condition CMD
+* <s>Start Countdown CMD</s>
+* <s>If Condition CMD<s/>
 * Exit Event Commands CMD
 * Add Label CMD
 * Goto Label CMD
@@ -11,11 +11,11 @@
 * <s>Change Money CMD</s>
 * Change Weapon CMD
 * Change Armor CMD
-* Change Party Members CMD
+* <s>Change Party Members CMD</s>
 * Change HP CMD
 * Change MP CMD
 * Change EXP CMD
-* Full Heal CMD
+* <s>Full Heal CMD</s>
 
 ## V 0.7.0
 * <s>Asset Server API Binding (experimental Testing)</s>
@@ -23,14 +23,14 @@
 * <s>Show Picture CMD</s>
 * Move Picture CMD
 * <s>Erase Picture CMD</s>
-* Play Animation CMD
-* Call Menu CMD
-* Loop CMD
+* <s>Play Animation CMD</s>
+* <s>Call Menu CMD</s>
+* <s>Loop CMD</s>
 * Keyboard Input CMD
-* Exit Loop CMD
-* Call Save Menu CMD
-* Enable/Disable Menu CMD
-* Set Variable CMD
+* <s>Exit Loop CMD</s>
+* <s>Call Save Menu CMD</s>
+* <s>Enable/Disable Menu CMD</s>
+* <s>Set Variable CMD</s>
 * Set Switch CMD
 * Number Input CMD
 
@@ -43,14 +43,14 @@
 * Input Name CMD
 * Exit Game CMD
 * Back to Titelscreen CMD
-* Change Battle BGM CMD
+* <s>Change Battle BGM CMD</s>
 * Change Battle End BGM CMD
 * On/Off Random Encounter BMG CMD
-* Change MessageBox Color/Style CMD
+* <s>Change MessageBox Color/Style CMD (Change WindowSkin)</s>
 * Play Movie CMD
 * Show Mapname CMD
 * Change Tileset CMD
-* Change Battle Background CMD
+* <s>Change Battle Background CMD</s>
 
 ## V 0.9.0
 * Change Level CMD
@@ -68,11 +68,11 @@
 * Remove Event CMD
 * Fade Out Screen CMD
 * Fade In Screen CMD
-* Tint Screen CMD
+* <s>Tint Screen CMD</s>
 * Blink Screen CMD
 * Shake Screen CMD
-* Wait CMD
-* Activate/Deactive Weathereffects CMD
+* <s>Wait CMD</s>
+* <s>Activate/Deactive Weathereffects CMD</s>
 * <s>Fade In BGM CMD</s>
 
 ## V 1.0.0
