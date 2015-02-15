@@ -7,7 +7,7 @@
 * Exit Event Commands CMD
 * Add Label CMD
 * Goto Label CMD
-* Comment CMD
+* <s>Comment CMD</s>
 * <s>Change Money CMD</s>
 * Change Weapon CMD
 * Change Armor CMD
@@ -39,9 +39,9 @@
 * <s>Fade Out BGM CMD</s>
 * <s>Play BGM CMD</s>
 * <s>Play Soundeffect CMD</s>
-* Stop Soundeffect CMD
+* <s>Stop Soundeffect CMD</s>
 * Input Name CMD
-* Exit Game CMD
+* <s>Exit Game CMD</s>
 * Back to Titelscreen CMD
 * <s>Change Battle BGM CMD</s>
 * Change Battle End BGM CMD
@@ -66,8 +66,8 @@
 * Hide/Show Event CMD
 * Show Speachbubble CMD
 * Remove Event CMD
-* Fade Out Screen CMD
-* Fade In Screen CMD
+* <s>Fade Out Screen CMD</s>
+* <s>Fade In Screen CMD</s>
 * <s>Tint Screen CMD</s>
 * Blink Screen CMD
 * Shake Screen CMD
