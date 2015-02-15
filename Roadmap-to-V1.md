@@ -5,8 +5,8 @@
 * <s>Start Countdown CMD</s>
 * <s>If Condition CMD<s/>
 * Exit Event Commands CMD
-* Add Label CMD
-* Goto Label CMD
+* Add Label CMD (Not supported in javascript)
+* Goto Label CMD (Not supported in javascript)
 * <s>Comment CMD</s>
 * <s>Change Money CMD</s>
 * Change Weapon CMD
