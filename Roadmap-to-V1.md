@@ -9,9 +9,9 @@
 * <s>Change Money CMD</s>
 * <s>Equip Item CMD</s>
 * <s>Change Party Members CMD</s>
-* Change HP CMD
-* Change MP CMD
-* Change EXP CMD
+* <s>Change HP CMD</s>
+* <s>Change MP CMD</s>
+* <s>Change EXP CMD</s>
 * <s>Full Heal CMD</s>
 
 ## V 0.7.0
@@ -28,11 +28,9 @@
 * <s>Call Save Menu CMD</s>
 * <s>Enable/Disable Menu CMD</s>
 * <s>Set Variable CMD</s>
-* Set Switch CMD
 * Number Input CMD
 
 ## V 0.8.0
-* Event SearchBox (https://github.com/rpgboss/rpgboss/issues/146)
 * <s>Fade Out BGM CMD</s>
 * <s>Play BGM CMD</s>
 * <s>Play Soundeffect CMD</s>
@@ -44,13 +42,12 @@
 * Change Battle End BGM CMD
 * On/Off Random Encounter BMG CMD
 * <s>Change MessageBox Color/Style CMD (Change WindowSkin)</s>
-* Play Movie CMD
 * Show Mapname CMD
 * Change Tileset CMD
 * <s>Change Battle Background CMD</s>
 
 ## V 0.9.0
-* Change Level CMD
+* <s>Change Level CMD</s>
 * Change Character Attribute CMD
 * Change Character Skill CMD
 * Change Equipment CMD
@@ -58,7 +55,7 @@
 * Change Character Class CMD
 * Change Character Description? CMD 
 * Teleport Vehicle CMD
-* Scroll Map CMD
+* <s>Scroll Map CMD</s>
 * Enter/Exit Vehicle CMD
 * Hide/Show Event CMD
 * Show Speachbubble CMD
