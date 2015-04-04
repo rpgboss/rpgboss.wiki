@@ -4,11 +4,10 @@
 * <s>Show Choice CMD</s>
 * <s>Start Countdown CMD</s>
 * <s>If Condition CMD<s/>
-* Exit Event Commands CMD
+* <s>Exit Event Commands CMD</s>
 * <s>Comment CMD</s>
 * <s>Change Money CMD</s>
-* Change Weapon CMD
-* Change Armor CMD
+* <s>Equip Item CMD</s>
 * <s>Change Party Members CMD</s>
 * Change HP CMD
 * Change MP CMD
