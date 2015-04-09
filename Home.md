@@ -11,4 +11,4 @@
 5. [Assets] (https://github.com/rpgboss/rpgboss/wiki/5.-Assets)
 6. [Creating a Custom Menu] (https://github.com/rpgboss/rpgboss/wiki/Create-A-Custom-Menu)
 
-*[Developers Guides] ()*
+*[Developers Guides] (https://github.com/rpgboss/rpgboss/wiki/Developers-Guides)*
