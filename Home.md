@@ -8,4 +8,4 @@
  - [Chests] (https://github.com/rpgboss/rpgboss/wiki/Chest-Events)
  - [Custom Event] (https://github.com/rpgboss/rpgboss/wiki/Custom-Events)
 4. [Navigating The Website]
-5. [Assets] ()
+5. [Assets] (https://github.com/rpgboss/rpgboss/wiki/5.-Assets)
