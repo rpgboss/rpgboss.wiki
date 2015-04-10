@@ -12,3 +12,5 @@
 6. [Creating a Custom Menu] (https://github.com/rpgboss/rpgboss/wiki/Create-A-Custom-Menu)
 
 *[Developers Guides] (https://github.com/rpgboss/rpgboss/wiki/Developers-Guides)*
+
+*[New Developers] (https://github.com/rpgboss/rpgboss/wiki/For-New--Developers)*
