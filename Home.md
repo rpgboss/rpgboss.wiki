@@ -1,4 +1,4 @@
-# ![](https://lh5.googleusercontent.com/-uaG1Crs9z6o/VSV2LQXg0eI/AAAAAAAABXg/eYmRA6LEqfA/w702-h109-no/3d_grunge_text_effect.png)
+# ![](https://lh4.googleusercontent.com/-T82DnjMwX6Q/VSfV9w_2P_I/AAAAAAAABZ8/9Up2tM7ceAE/w957-h90-no/3d_lava_text_effect%2B%281%29.png)
 [![](https://lh6.googleusercontent.com/-s1JdPiGpn-I/VSfUL7-Q2PI/AAAAAAAABYw/ZZnOMimuPVc/w955-h126-no/3d_marble_text_effect%2B%281%29.png)](https://github.com/rpgboss/rpgboss/wiki/1.-Get-Started)
 -
 [![](https://lh6.googleusercontent.com/-kvd6S-cg6VA/VSfVhGRhpjI/AAAAAAAABZc/YS8Y9MWtC1k/w880-h161-no/3d_marble_text_effect%2B%284%29.png)] (https://github.com/rpgboss/rpgboss/wiki/2.-Creating-a-Basic-Game)
