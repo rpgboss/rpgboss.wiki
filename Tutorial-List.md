@@ -3,11 +3,11 @@
 This is a list of all tutorials
 that will be created one after another.
 
-* Create a new project
-* Change game title
-* Create an event
-* Add commands to an event
-* Delete commands on an event
+* <s>Create a new project<s>
+* <S>Change game title<S>
+* <S>Create an event<S>
+* <S>Add commands to an event<S>
+* <S>Delete commands on an event<S>
 * Create a map
 * Delete a map
 * Understanding the map layers
