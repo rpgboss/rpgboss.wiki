@@ -9,7 +9,6 @@
 3. [Navigating The Website] (https://github.com/rpgboss/rpgboss/wiki/4.-Navigating-The-Website)
 4. [Assets] (https://github.com/rpgboss/rpgboss/wiki/5.-Assets)
 5. [Creating a Custom Menu] (https://github.com/rpgboss/rpgboss/wiki/Create-A-Custom-Menu)
-6. Creating a Map
 
 *[Developers Guides] (https://github.com/rpgboss/rpgboss/wiki/Developers-Guides)*
 
