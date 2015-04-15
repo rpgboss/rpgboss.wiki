@@ -11,7 +11,7 @@
 5. [Creating a Custom Menu] (https://github.com/rpgboss/rpgboss/wiki/Create-A-Custom-Menu)]
  - [Creating a map] (https://github.com/rpgboss/rpgboss/wiki/7.-Creating-a-Map)
  - [Deleting a map] (https://github.com/rpgboss/rpgboss/wiki/8.-Deleting-a-Map)
- - [Creating a Building] ()
+ - [Creating a Building] (https://github.com/rpgboss/rpgboss/wiki/9.-Creating-a-Building)
  
 
 *[Developers Guides] (https://github.com/rpgboss/rpgboss/wiki/Developers-Guides)*
