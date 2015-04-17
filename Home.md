@@ -19,3 +19,8 @@
 *[New Developers] (https://github.com/rpgboss/rpgboss/wiki/For-New--Developers)*
 
 # *[![](https://lh6.googleusercontent.com/-ZMS0AdFNTfM/VSfRyT6iwfI/AAAAAAAABX8/tLoxtEkAucA/w955-h90-no/3d_lava_text_effect.png)] (https://github.com/rpgboss/rpgboss/wiki/Roadmap-to-V1)*
+
+## ![](https://lh5.googleusercontent.com/-mwF6f3R6ISo/VTEB_n0rzdI/AAAAAAAABcs/xvJF_Jh7tLU/w1593-h124-no/3d_stone_text_effect.png)
+[![](https://lh3.googleusercontent.com/-m41z8q_4vXs/VTEBKsBKdfI/AAAAAAAABcY/Uvd_RAhfVio/w253-h265-no/Screen%2BShot%2B2015-04-17%2Bat%2B8.46.41%2BAM.png)](https://github.com/rpgboss/rpgboss/wiki/1.-Get-Started)
+
+# A web series by Scotty Venable based on the characters from the RPGBoss engine!
