@@ -68,5 +68,7 @@
 * <s>Wait CMD</s>
 * <s>Activate/Deactive Weathereffects CMD</s>
 * <s>Fade In BGM CMD</s>
+* Memorize current position
+* Teleport to memorized position
 
 ## V 1.0.0
