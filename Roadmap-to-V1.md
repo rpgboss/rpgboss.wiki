@@ -23,21 +23,20 @@
 * <s>Play Animation CMD</s>
 * <s>Call Menu CMD</s>
 * <s>Loop CMD</s>
-* Keyboard Input CMD
+* <s>Keyboard Input CMD</s>
 * <s>Exit Loop CMD</s>
 * <s>Call Save Menu CMD</s>
 * <s>Enable/Disable Menu CMD</s>
 * <s>Set Variable CMD</s>
-* Number Input CMD
+* <s>Number Input CMD</s>
 
 ## V 0.8.0
 * <s>Fade Out BGM CMD</s>
 * <s>Play BGM CMD</s>
 * <s>Play Soundeffect CMD</s>
 * <s>Stop Soundeffect CMD</s>
-* Input Name CMD
+* <s>Input Name CMD</s>
 * <s>Exit Game CMD</s>
-* Back to Titelscreen CMD
 * <s>Change Battle BGM CMD</s>
 * Change Battle End BGM CMD
 * On/Off Random Encounter BMG CMD
@@ -49,16 +48,15 @@
 ## V 0.9.0
 * <s>Change Level CMD</s>
 * Change Character Attribute CMD
-* Change Character Skill CMD
-* Change Equipment CMD
-* Change Name CMD
+* <s>Change Character Skill CMD</s>
+* <s>Change Equipment CMD
+* <s>Change Name CMD</s>
 * Change Character Class CMD
 * Change Character Description? CMD 
 * Teleport Vehicle CMD
 * <s>Scroll Map CMD</s>
 * Enter/Exit Vehicle CMD
 * Hide/Show Event CMD
-* Show Speachbubble CMD
 * Remove Event CMD
 * <s>Fade Out Screen CMD</s>
 * <s>Fade In Screen CMD</s>
