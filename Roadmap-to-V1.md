@@ -70,3 +70,5 @@
 * Teleport to memorized position
 
 ## V 1.0.0
+* OSX Editor support
+* OSX Export support
