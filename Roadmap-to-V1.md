@@ -62,7 +62,7 @@
 * <s>Fade In Screen CMD</s>
 * <s>Tint Screen CMD</s>
 * Blink Screen CMD
-* Shake Screen CMD
+* <s>Shake Screen CMD</s>
 * <s>Wait CMD</s>
 * <s>Activate/Deactive Weathereffects CMD</s>
 * <s>Fade In BGM CMD</s>
