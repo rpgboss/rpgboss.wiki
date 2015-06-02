@@ -39,10 +39,9 @@
 * <s>Exit Game CMD</s>
 * <s>Change Battle BGM CMD</s>
 * Change Battle End BGM CMD
-* On/Off Random Encounter BMG CMD
+* <s>On/Off Random Encounter BMG CMD<s>
 * <s>Change MessageBox Color/Style CMD (Change WindowSkin)</s>
 * Show Mapname CMD
-* Change Tileset CMD
 * <s>Change Battle Background CMD</s>
 
 ## V 0.9.0
@@ -53,7 +52,7 @@
 * <s>Change Name CMD</s>
 * Change Character Class CMD
 * Change Character Description? CMD 
-* Teleport Vehicle CMD
+* <s>Teleport Vehicle CMD</s>
 * <s>Scroll Map CMD</s>
 * Enter/Exit Vehicle CMD
 * Hide/Show Event CMD
