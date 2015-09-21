@@ -1,1 +1,1 @@
-Will places with links of tutorial guides.
+I will contribute by making tutorials in the weekend
