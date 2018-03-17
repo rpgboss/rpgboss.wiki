@@ -2,7 +2,7 @@
 -
 [![](https://lh6.googleusercontent.com/-kvd6S-cg6VA/VSfVhGRhpjI/AAAAAAAABZc/YS8Y9MWtC1k/w880-h161-no/3d_marble_text_effect%2B%284%29.png)](https://github.com/rpgboss/rpgboss/wiki/2.-Creating-a-Basic-Game)
 [![](https://lh5.googleusercontent.com/-3fF8IAAPuXw/VSfVC8FsWBI/AAAAAAAABZA/Hmfhu2tsK3Q/w958-h122-no/3d_marble_text_effect%2B%283%29.png)](https://github.com/rpgboss/rpgboss/wiki/3.-Creating-Events)
-##[Getting Started](https://github.com/rpgboss/rpgboss/wiki/1.-Get-Started)
+## [Getting Started](https://github.com/rpgboss/rpgboss/wiki/1.-Get-Started)
 ### - [NPC's](https://github.com/rpgboss/rpgboss/wiki/NPC-Events)
 ### - [Chests](https://github.com/rpgboss/rpgboss/wiki/Chest-Events)
 ### - [Custom Event](https://github.com/rpgboss/rpgboss/wiki/Custom-Events)
